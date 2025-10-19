@@ -1,0 +1,7 @@
+firebase_admin
+pandas
+numpy
+scipy
+scikit-learn
+pywavelets
+google-cloud-firestore
